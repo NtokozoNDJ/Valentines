@@ -1,0 +1,11 @@
+# Node and general
+node_modules/
+.DS_Store
+*.log
+.env
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
